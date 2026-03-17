@@ -8,8 +8,6 @@ I've been through it. Multiple times. And the single most effective thing that h
 
 This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, Databricks, and CompTIA**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
 
-👉 All exam dumps are available at [**CheapestExamDumps.com**](https://www.cheapestexamdumps.com/) — each one includes a **free 15-question sample** you can try without signing up.
-
 ---
 
 ## 🧭 Table of Contents
@@ -266,19 +264,11 @@ These are things I wish someone had told me before my first cert exam:
 
 ## 📥 Where to Get These Exam Dumps
 
-All the exam dumps listed above are available at [**CheapestExamDumps.com**](https://www.cheapestexamdumps.com/).
-
-Here's what you get:
-
-- ✅ **Free 15-question sample** for every exam — no account needed
-- ✅ **Expert-verified answers** with detailed explanations
-- ✅ **Updated monthly** to match current exam objectives
-- ✅ **Instant download** in both HTML (interactive, with show/hide toggles) and PDF (print-ready)
-- ✅ **One-time payment of $19** per exam — no subscriptions
+👉 [**Browse all 61+ exam dumps here**](https://www.cheapestexamdumps.com/)
 
 I've tried a lot of exam prep resources over the years, and the combination of real questions + detailed explanations + low cost is hard to beat. The free sample is genuinely useful too — 15 questions is enough to see whether the material matches what you need.
 
-👉 [**Browse all 61+ exam dumps here**](https://www.cheapestexamdumps.com/)
+
 
 ---
 
@@ -291,29 +281,3 @@ An exam dump is a collection of practice questions sourced from real IT certific
 **Are exam dumps enough to pass?**
 
 Exam dumps are an excellent study tool, but I'd recommend combining them with hands-on practice and official documentation — especially for exams with labs (like Microsoft) or performance-based questions (like CompTIA). That said, for purely multiple-choice exams (AWS, Databricks), a thorough exam dump can get you very far on its own.
-
-**How often are the dumps updated?**
-
-All exam dumps on [CheapestExamDumps](https://www.cheapestexamdumps.com/) are updated monthly. Each exam page displays the last update date so you can verify you're studying current material.
-
-**Can I try a sample before buying?**
-
-Yes — every exam includes a **free 15-question preview** right on the page. No signup, no payment, no catch.
-
-**What file formats do I get?**
-
-You receive two files: an interactive **HTML file** (best for on-screen study — answers toggle on/off) and a **PDF file** (great for printing or reading offline).
-
-For more details, check the [FAQ page](https://www.cheapestexamdumps.com/faq) or the [About page](https://www.cheapestexamdumps.com/about).
-
----
-
-<p align="center">
-  <a href="https://www.cheapestexamdumps.com/"><strong>🌐 CheapestExamDumps.com</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.cheapestexamdumps.com/about">About</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.cheapestexamdumps.com/faq">FAQ</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.cheapestexamdumps.com/contact">Contact</a>
-</p>
