@@ -8,6 +8,8 @@ I've been through it. Multiple times. And the single most effective thing that h
 
 This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, and CompTIA**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
 
+> **Last verified:** 2026-09-06 — all 67 links below were checked against the live catalog. Vendor pricing and exam formats are taken from official vendor documentation and change periodically; always confirm on the vendor's own page before booking.
+
 ---
 
 ## 🧭 Table of Contents
