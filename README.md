@@ -6,7 +6,7 @@ If you're preparing for an IT certification exam, you already know the struggle:
 
 I've been through it. Multiple times. And the single most effective thing that helped me pass was practicing with **exam dumps** — real questions from actual exams, with verified answers and solid explanations.
 
-This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, Databricks, and CompTIA**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
+This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, and CompTIA**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
 
 ---
 
@@ -17,7 +17,6 @@ This repo is a curated collection of links to high-quality exam dumps for the mo
 - [AWS Exam Dumps](#-amazon-aws-certification-exam-dumps)
 - [Microsoft Exam Dumps](#-microsoft-certification-exam-dumps)
 - [Google Cloud Exam Dumps](#-google-cloud-certification-exam-dumps)
-- [Databricks Exam Dumps](#-databricks-certification-exam-dumps)
 - [CompTIA Exam Dumps](#-comptia-certification-exam-dumps)
 - [Tips for Passing Your Certification Exam](#-tips-for-passing-your-certification-exam)
 - [Where to Get These Exam Dumps](#-where-to-get-these-exam-dumps)
@@ -37,7 +36,7 @@ If you've never taken a proctored IT certification exam before, here's a quick r
 
 4. **Results** — Most exams give you a pass/fail result immediately after you finish. AWS and Microsoft show your score on screen right away. Google Cloud results typically arrive within 7–10 business days.
 
-5. **Certification** — Once you pass, you receive a digital badge and certificate. Most certs are valid for **2–3 years** before you need to renew or recertify.
+5. **Certification** — Once you pass, you receive a digital badge and certificate. Most certs are valid for **1–3 years** depending on the vendor before you need to renew or recertify.
 
 > 💡 **Pro tip:** The single biggest mistake people make is not practicing under timed conditions. An exam dump helps because it exposes you to the exact question styles and difficulty level you'll face — so there are no surprises on test day.
 
@@ -45,72 +44,60 @@ If you've never taken a proctored IT certification exam before, here's a quick r
 
 ## ⏱ Exam Duration & Format by Vendor
 
-One of the most common questions I get is *"how long do I actually have?"* — here's a breakdown based on official vendor documentation:
+One of the most common questions I get is *"how long do I actually have?"* — here's a breakdown based on official vendor documentation. Prices are US list prices and vary by region.
 
 ### Amazon Web Services (AWS)
 
-| Level | Duration | Questions | Passing Score |
-|-------|----------|-----------|---------------|
-| Foundational (CLF-C02) | 90 minutes | 65 | 700 / 1000 |
-| Associate (SAA, DVA) | 130 minutes | 65 | 720 / 1000 |
-| Professional (DOP, SAP) | 180 minutes | 75 | 750 / 1000 |
-| Specialty (SCS, ANS, DEA, AIF) | 180 minutes | 65 | 750 / 1000 |
+| Level | Duration | Questions | Passing Score | Price |
+|-------|----------|-----------|---------------|-------|
+| Foundational (CLF-C02, AIF-C01) | 90 min | 65 | 700 / 1000 | $100 |
+| Associate (SAA, DVA, DEA, MLA, SOA) | 130 min | 65 | 720 / 1000 | $150 |
+| Professional (DOP, SAP, AIP) | 180 min | 75 | 750 / 1000 | $300 |
+| Specialty (ANS, SCS) | 170 min | 65 | 750 / 1000 | $300 |
 
 - **Format:** Multiple-choice and multiple-response. No labs or simulations.
 - **Delivered by:** Pearson VUE (test center or online).
-- **Cost:** $100 (Foundational), $150 (Associate), $300 (Professional/Specialty).
 - **Validity:** 3 years.
+- **Heads up:** AWS Certified Advanced Networking – Specialty (ANS-C01) has a final exam date of **December 31, 2026**.
 
 ### Microsoft
 
-| Level | Duration | Seat Time | Questions |
-|-------|----------|-----------|-----------|
-| Fundamentals (AZ-900, AI-900, etc.) | 45 min | 65 min | 40–60 |
-| Associate / Expert (without labs) | 100 min | 120 min | 40–60 |
-| Associate / Expert (with labs) | 120 min | 140 min | 40–60 |
+| Level | Duration | Seat Time | Questions | Price |
+|-------|----------|-----------|-----------|-------|
+| Fundamentals (AZ-900, DP-900, SC-900, PL-900, AB-900) | 45 min | 65 min | 40–60 | $99 |
+| Associate / Expert (without labs) | 100 min | 120 min | 40–60 | $165 |
+| Associate / Expert (with labs) | 120 min | 140 min | 40–60 | $165 |
 
 - **Format:** Multiple-choice, case studies, drag-and-drop, and sometimes hands-on labs in a live Azure environment.
 - **Delivered by:** Pearson VUE (test center or online).
-- **Cost:** $165 (role-based exams), free (Fundamentals exams are sometimes offered free at Microsoft events).
-- **Validity:** 1 year (renewed via a free online assessment on Microsoft Learn).
+- **Validity:** 1 year for role-based certifications (renewed free via an online assessment on Microsoft Learn). Fundamentals certifications do not expire.
 - **Note:** Seat time includes reading instructions and the NDA. You can take breaks, but the clock keeps running.
+- **Discounts:** Microsoft periodically offers 50%-off or free Fundamentals vouchers through Virtual Training Days — worth checking before you pay full price.
 
 ### Google Cloud
 
-| Level | Duration | Questions |
-|-------|----------|-----------|
-| Digital Leader / Foundational | 90 minutes | 50–60 |
-| Associate | 120 minutes | 50–60 |
-| Professional | 120 minutes | 50–60 |
+| Level | Duration | Questions | Price |
+|-------|----------|-----------|-------|
+| Foundational (Cloud Digital Leader, Generative AI Leader) | 90 min | 50–60 | $99 |
+| Associate (Cloud Engineer, Workspace Administrator) | 120 min | 50–60 | $125 |
+| Professional | 120 min | 50–60 | $200 |
 
 - **Format:** Multiple-choice and multiple-select. Professional exams often include case study scenarios.
 - **Delivered by:** Kryterion (online) or onsite test centers.
-- **Cost:** $99 (Foundational), $200 (Associate), $200 (Professional).
-- **Validity:** 2 years (with a shorter renewal exam available).
-
-### Databricks
-
-| Level | Duration | Questions |
-|-------|----------|-----------|
-| Associate | 90 minutes | 45–48 |
-| Professional | 120 minutes | 59–60 |
-
-- **Format:** Multiple-choice only. Exams may include unscored pilot questions.
-- **Delivered by:** Online or at test centers.
-- **Cost:** $200 for all levels.
-- **Validity:** 2 years.
-- **Recommended experience:** 6+ months (Associate), 1+ year in production (Professional).
+- **Validity:** 2 years (3 years for some Professional certifications).
 
 ### CompTIA
 
-| Level | Duration | Questions |
-|-------|----------|-----------|
-| All current exams (A+, Network+, Security+, CySA+, Cloud+) | 90 minutes | Up to 90 |
+| Exam | Duration | Questions |
+|------|----------|-----------|
+| A+ (220-1201 / 220-1202), Network+ (N10-009), Security+ (SY0-701), Cloud+ (CV0-004), Project+ (PK0-005) | 90 min | Up to 90 |
+| CySA+ (CS0-003) | 165 min | Up to 85 |
+| PenTest+ (PT0-003) | 165 min | Up to 90 |
 
-- **Format:** Multiple-choice, multiple-response, and **performance-based questions (PBQs)** — these are simulations where you configure something in a virtual environment. PBQs usually appear first.
+- **Format:** Multiple-choice, multiple-response, and **performance-based questions (PBQs)** — simulations where you configure something in a virtual environment. PBQs usually appear first.
 - **Delivered by:** Pearson VUE (test center or online).
-- **Cost:** $369 (varies by exam and region).
-- **Validity:** 3 years (can be renewed through continuing education or retaking).
+- **Validity:** 3 years (renewable through continuing education or retaking).
+- **Price:** Varies significantly by exam and region — check [CompTIA's official pricing](https://www.comptia.org/en-us/certifications/) before booking. A+ requires passing **both** Core 1 and Core 2, so budget for two exam fees.
 
 > 💡 **Pro tip:** CompTIA PBQs can eat up a lot of time. Many experienced test-takers recommend flagging the PBQs, doing all the multiple-choice questions first, then returning to the PBQs with whatever time is left.
 
@@ -120,112 +107,117 @@ One of the most common questions I get is *"how long do I actually have?"* — h
 
 AWS certifications are some of the most in-demand credentials in cloud computing. If you're starting out, the **Cloud Practitioner (CLF-C02)** is a great entry point. For developers and architects, the **Solutions Architect Associate (SAA-C03)** is the gold standard that most employers look for.
 
-| Exam Code | Exam Name | Exam Dump |
-|-----------|-----------|-----------|
-| **CLF-C02** | AWS Certified Cloud Practitioner | [View Dump](https://www.certblaze.com/amazon/clf-c02) |
-| **SAA-C03** | AWS Certified Solutions Architect – Associate | [View Dump](https://www.certblaze.com/amazon/saa-c03) |
-| **DVA-C02** | AWS Certified Developer – Associate | [View Dump](https://www.certblaze.com/amazon/dva-c02) |
-| **DOP-C02** | AWS Certified DevOps Engineer – Professional | [View Dump](https://www.certblaze.com/amazon/dop-c02) |
-| **ANS-C01** | AWS Certified Advanced Networking – Specialty | [View Dump](https://www.certblaze.com/amazon/ans-c01) |
-| **SCS-C02** | AWS Certified Security – Specialty | [View Dump](https://www.certblaze.com/amazon/scs-c02) |
-| **DEA-C01** | AWS Certified Data Analytics – Specialty | [View Dump](https://www.certblaze.com/amazon/dea-c01) |
-| **AIF-C01** | AWS Certified Artificial Intelligence – Specialty | [View Dump](https://www.certblaze.com/amazon/aif-c01) |
+| Exam Code | Exam Name | Level | Exam Dump |
+|---|---|---|---|
+| **AIF-C01** | AWS Certified AI Practitioner | Foundational | [AIF-C01 Dump](https://www.certblaze.com/amazon/aif-c01) |
+| **AIP-C01** | AWS Certified Generative AI Developer - Professional | Professional | [AIP-C01 Dump](https://www.certblaze.com/amazon/aip-c01) |
+| **ANS-C01** | AWS Certified Advanced Networking - Specialty | Specialty | [ANS-C01 Dump](https://www.certblaze.com/amazon/ans-c01) |
+| **CLF-C02** | AWS Certified Cloud Practitioner | Foundational | [CLF-C02 Dump](https://www.certblaze.com/amazon/clf-c02) |
+| **DEA-C01** | AWS Certified Data Engineer - Associate | Associate | [DEA-C01 Dump](https://www.certblaze.com/amazon/dea-c01) |
+| **DOP-C02** | AWS Certified DevOps Engineer - Professional | Professional | [DOP-C02 Dump](https://www.certblaze.com/amazon/dop-c02) |
+| **DVA-C02** | AWS Certified Developer - Associate | Associate | [DVA-C02 Dump](https://www.certblaze.com/amazon/dva-c02) |
+| **MLA-C01** | AWS Certified Machine Learning Engineer - Associate | Associate | [MLA-C01 Dump](https://www.certblaze.com/amazon/mla-c01) |
+| **SAA-C03** | AWS Certified Solutions Architect - Associate | Associate | [SAA-C03 Dump](https://www.certblaze.com/amazon/saa-c03) |
+| **SAP-C02** | AWS Certified Solutions Architect - Professional | Professional | [SAP-C02 Dump](https://www.certblaze.com/amazon/sap-c02) |
+| **SCS-C03** | AWS Certified Security - Specialty | Specialty | [SCS-C03 Dump](https://www.certblaze.com/amazon/scs-c03) |
+| **SOA-C03** | AWS Certified CloudOps Engineer - Associate | Associate | [SOA-C03 Dump](https://www.certblaze.com/amazon/soa-c03) |
 
 ---
 
 ## 🔷 Microsoft Certification Exam Dumps
 
-Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, Microsoft 365, Power Platform, Dynamics 365, and security/compliance. The Fundamentals-level exams (AZ-900, AI-900, etc.) are beginner-friendly and a solid starting point if you're new to the Microsoft ecosystem.
+Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, Microsoft 365, Power Platform, Dynamics 365, security/compliance, and the newer AI and Copilot tracks. The Fundamentals-level exams (AZ-900, DP-900, SC-900) are beginner-friendly and a solid starting point if you're new to the Microsoft ecosystem.
 
-### Azure Exams
-
-| Exam Code | Exam Name | Certification | Exam Dump |
-|-----------|-----------|---------------|-----------|
-| **AZ-900** | Microsoft Azure Fundamentals | Azure Fundamentals | [View Dump](https://www.certblaze.com/microsoft/az-900) |
-| **AZ-104** | Microsoft Azure Administrator | Azure Administrator Associate | [View Dump](https://www.certblaze.com/microsoft/az-104) |
-| **AZ-140** | Configuring and Operating Microsoft Azure Virtual Desktop | Azure Virtual Desktop Specialty | [View Dump](https://www.certblaze.com/microsoft/az-140) |
-| **AZ-204** | Developing Solutions for Microsoft Azure | Azure Developer Associate | [View Dump](https://www.certblaze.com/microsoft/az-204) |
-| **AZ-305** | Designing Microsoft Azure Infrastructure Solutions | Azure Solutions Architect Expert | [View Dump](https://www.certblaze.com/microsoft/az-305) |
-| **AZ-400** | Designing and Implementing Microsoft DevOps Solutions | Azure DevOps Engineer Expert | [View Dump](https://www.certblaze.com/microsoft/az-400) |
-| **AZ-500** | Microsoft Azure Security Technologies | Azure Security Engineer Associate | [View Dump](https://www.certblaze.com/microsoft/az-500) |
-| **AZ-700** | Designing and Implementing Microsoft Azure Networking Solutions | Azure Network Engineer Associate | [View Dump](https://www.certblaze.com/microsoft/az-700) |
-
-### Azure AI & Data Exams
+### Azure Infrastructure & Fundamentals
 
 | Exam Code | Exam Name | Certification | Exam Dump |
-|-----------|-----------|---------------|-----------|
-| **AI-102** | Designing and Implementing a Microsoft Azure AI Solution | Azure AI Engineer Associate | [View Dump](https://www.certblaze.com/microsoft/ai-102) |
-| **AI-900** | Microsoft Azure AI Fundamentals | Azure AI Fundamentals | [View Dump](https://www.certblaze.com/microsoft/ai-900) |
-| **DP-100** | Designing and Implementing a Data Science Solution on Azure | Data Science Associate | [View Dump](https://www.certblaze.com/microsoft/dp-100) |
-| **DP-600** | Implementing Analytics Solutions Using Microsoft Fabric | Fabric Analytics Engineer Associate | [View Dump](https://www.certblaze.com/microsoft/dp-600) |
-| **DP-700** | Implementing Data Engineering Solutions Using Microsoft Fabric | Fabric Data Engineer Associate | [View Dump](https://www.certblaze.com/microsoft/dp-700) |
-| **DP-900** | Microsoft Azure Data Fundamentals | Azure Data Fundamentals | [View Dump](https://www.certblaze.com/microsoft/dp-900) |
+|---|---|---|---|
+| **AZ-104** | Microsoft Azure Administrator | Microsoft Certified: Azure Administrator Associate | [AZ-104 Dump](https://www.certblaze.com/microsoft/az-104) |
+| **AZ-140** | Configuring and Operating Microsoft Azure Virtual Desktop | Microsoft Certified: Azure Virtual Desktop Specialty | [AZ-140 Dump](https://www.certblaze.com/microsoft/az-140) |
+| **AZ-305** | Designing Microsoft Azure Infrastructure Solutions | Microsoft Certified: Azure Solutions Architect Expert | [AZ-305 Dump](https://www.certblaze.com/microsoft/az-305) |
+| **AZ-400** | Designing and Implementing Microsoft DevOps Solutions | Microsoft Certified: Azure DevOps Engineer Expert | [AZ-400 Dump](https://www.certblaze.com/microsoft/az-400) |
+| **AZ-500** | Microsoft Azure Security Technologies | Microsoft Certified: Azure Security Engineer Associate | [AZ-500 Dump](https://www.certblaze.com/microsoft/az-500) |
+| **AZ-700** | Designing and Implementing Microsoft Azure Networking Solutions | Microsoft Certified: Azure Network Engineer Associate | [AZ-700 Dump](https://www.certblaze.com/microsoft/az-700) |
+| **AZ-900** | Microsoft Azure Fundamentals | Microsoft Certified: Azure Fundamentals | [AZ-900 Dump](https://www.certblaze.com/microsoft/az-900) |
 
-### Microsoft 365 Exams
-
-| Exam Code | Exam Name | Certification | Exam Dump |
-|-----------|-----------|---------------|-----------|
-| **MS-102** | Microsoft 365 Administrator | Microsoft 365 Administrator Expert | [View Dump](https://www.certblaze.com/microsoft/ms-102) |
-| **MS-700** | Managing Microsoft Teams | Teams Administrator Associate | [View Dump](https://www.certblaze.com/microsoft/ms-700) |
-| **MS-900** | Microsoft 365 Fundamentals | Microsoft 365 Fundamentals | [View Dump](https://www.certblaze.com/microsoft/ms-900) |
-
-### Power Platform Exams
+### AI, Copilot & Agentic AI
 
 | Exam Code | Exam Name | Certification | Exam Dump |
-|-----------|-----------|---------------|-----------|
-| **PL-200** | Microsoft Power Platform Functional Consultant | Power Platform Functional Consultant Associate | [View Dump](https://www.certblaze.com/microsoft/pl-200) |
-| **PL-300** | Microsoft Power BI Data Analyst | Power BI Data Analyst Associate | [View Dump](https://www.certblaze.com/microsoft/pl-300) |
-| **PL-400** | Microsoft Power Platform Developer | Power Platform Developer Associate | [View Dump](https://www.certblaze.com/microsoft/pl-400) |
-| **PL-500** | Microsoft Power Automate RPA Developer | Power Automate RPA Developer Associate | [View Dump](https://www.certblaze.com/microsoft/pl-500) |
-| **PL-600** | Microsoft Power Platform Solution Architect | Power Platform Solution Architect Expert | [View Dump](https://www.certblaze.com/microsoft/pl-600) |
-| **PL-900** | Microsoft Power Platform Fundamentals | Power Platform Fundamentals | [View Dump](https://www.certblaze.com/microsoft/pl-900) |
+|---|---|---|---|
+| **AB-100** | Agentic AI Business Solutions Architect | Microsoft Certified: Agentic AI Business Solutions Architect | [AB-100 Dump](https://www.certblaze.com/microsoft/ab-100) |
+| **AB-730** | AI Business Professional | Microsoft Certified: AI Business Professional | [AB-730 Dump](https://www.certblaze.com/microsoft/ab-730) |
+| **AB-731** | AI Transformation Leader | Microsoft Certified: AI Transformation Leader | [AB-731 Dump](https://www.certblaze.com/microsoft/ab-731) |
+| **AB-900** | Microsoft 365 Copilot and Agent Administration Fundamentals | Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | [AB-900 Dump](https://www.certblaze.com/microsoft/ab-900) |
+| **AI-103** | Develop AI apps and agents on Azure | Microsoft Certified: Azure AI Apps and Agents Developer Associate | [AI-103 Dump](https://www.certblaze.com/microsoft/ai-103) |
+| **AI-300** | Operationalizing Machine Learning and Generative AI Solutions | Microsoft Certified: Machine Learning Operations (MLOps) Engineer Associate | [AI-300 Dump](https://www.certblaze.com/microsoft/ai-300) |
 
-### Security, Compliance & Identity Exams
+### Data & Analytics
 
 | Exam Code | Exam Name | Certification | Exam Dump |
-|-----------|-----------|---------------|-----------|
-| **SC-100** | Microsoft Cybersecurity Architect | Cybersecurity Architect Expert | [View Dump](https://www.certblaze.com/microsoft/sc-100) |
-| **SC-200** | Microsoft Security Operations Analyst | Security Operations Analyst Associate | [View Dump](https://www.certblaze.com/microsoft/sc-200) |
-| **SC-300** | Microsoft Entra Identity and Access Administrator | Identity and Access Administrator Associate | [View Dump](https://www.certblaze.com/microsoft/sc-300) |
-| **SC-400** | Microsoft Information Protection Administrator | Information Protection Administrator Associate | [View Dump](https://www.certblaze.com/microsoft/sc-400) |
-| **SC-900** | Microsoft Security, Compliance, and Identity Fundamentals | Security, Compliance, and Identity Fundamentals | [View Dump](https://www.certblaze.com/microsoft/sc-900) |
+|---|---|---|---|
+| **DP-600** | Implementing Analytics Solutions Using Microsoft Fabric | Microsoft Certified: Fabric Analytics Engineer Associate | [DP-600 Dump](https://www.certblaze.com/microsoft/dp-600) |
+| **DP-700** | Implementing Data Engineering Solutions Using Microsoft Fabric | Microsoft Certified: Fabric Data Engineer Associate | [DP-700 Dump](https://www.certblaze.com/microsoft/dp-700) |
+| **DP-900** | Microsoft Azure Data Fundamentals | Microsoft Certified: Azure Data Fundamentals | [DP-900 Dump](https://www.certblaze.com/microsoft/dp-900) |
+
+### Microsoft 365 & Endpoint
+
+| Exam Code | Exam Name | Certification | Exam Dump |
+|---|---|---|---|
+| **MD-102** | Endpoint Administrator | Microsoft 365 Certified: Endpoint Administrator Associate | [MD-102 Dump](https://www.certblaze.com/microsoft/md-102) |
+| **MS-102** | Microsoft 365 Administrator | Microsoft 365 Certified: Administrator Expert | [MS-102 Dump](https://www.certblaze.com/microsoft/ms-102) |
+| **MS-700** | Managing Microsoft Teams | Microsoft 365 Certified: Teams Administrator Associate | [MS-700 Dump](https://www.certblaze.com/microsoft/ms-700) |
+| **MS-721** | Collaboration Communications Systems Engineer | Microsoft 365 Certified: Collaboration Communications Systems Engineer Associate | [MS-721 Dump](https://www.certblaze.com/microsoft/ms-721) |
+
+### Power Platform
+
+| Exam Code | Exam Name | Certification | Exam Dump |
+|---|---|---|---|
+| **PL-200** | Microsoft Power Platform Functional Consultant | Microsoft Certified: Power Platform Functional Consultant Associate | [PL-200 Dump](https://www.certblaze.com/microsoft/pl-200) |
+| **PL-300** | Microsoft Power BI Data Analyst | Microsoft Certified: Power BI Data Analyst Associate | [PL-300 Dump](https://www.certblaze.com/microsoft/pl-300) |
+| **PL-400** | Microsoft Power Platform Developer | Microsoft Certified: Power Platform Developer Associate | [PL-400 Dump](https://www.certblaze.com/microsoft/pl-400) |
+| **PL-900** | Microsoft Power Platform Fundamentals | Microsoft Certified: Power Platform Fundamentals | [PL-900 Dump](https://www.certblaze.com/microsoft/pl-900) |
+
+### Dynamics 365
+
+| Exam Code | Exam Name | Certification | Exam Dump |
+|---|---|---|---|
+| **MB-230** | Microsoft Dynamics 365 Customer Service Functional Consultant | Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate | [MB-230 Dump](https://www.certblaze.com/microsoft/mb-230) |
+| **MB-310** | Microsoft Dynamics 365 Finance Functional Consultant | Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate | [MB-310 Dump](https://www.certblaze.com/microsoft/mb-310) |
+| **MB-330** | Microsoft Dynamics 365 Supply Chain Management Functional Consultant | Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate | [MB-330 Dump](https://www.certblaze.com/microsoft/mb-330) |
+| **MB-500** | Microsoft Dynamics 365: Finance and Operations Apps Developer | Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate | [MB-500 Dump](https://www.certblaze.com/microsoft/mb-500) |
+| **MB-800** | Microsoft Dynamics 365 Business Central Functional Consultant | Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate | [MB-800 Dump](https://www.certblaze.com/microsoft/mb-800) |
+| **MB-820** | Microsoft Dynamics 365 Business Central Developer | Microsoft Certified: Dynamics 365 Business Central Developer Associate | [MB-820 Dump](https://www.certblaze.com/microsoft/mb-820) |
+
+### Security, Compliance & Identity
+
+| Exam Code | Exam Name | Certification | Exam Dump |
+|---|---|---|---|
+| **SC-100** | Microsoft Cybersecurity Architect | Microsoft Certified: Cybersecurity Architect Expert | [SC-100 Dump](https://www.certblaze.com/microsoft/sc-100) |
+| **SC-200** | Microsoft Security Operations Analyst | Microsoft Certified: Security Operations Analyst Associate | [SC-200 Dump](https://www.certblaze.com/microsoft/sc-200) |
+| **SC-300** | Microsoft Entra Identity and Access Administrator | Microsoft Certified: Identity and Access Administrator Associate | [SC-300 Dump](https://www.certblaze.com/microsoft/sc-300) |
+| **SC-400** | Microsoft Information Protection Administrator | Microsoft Certified: Information Protection and Compliance Administrator Associate | [SC-400 Dump](https://www.certblaze.com/microsoft/sc-400) |
+| **SC-900** | Microsoft Security, Compliance, and Identity Fundamentals | Microsoft Certified: Security, Compliance, and Identity Fundamentals | [SC-900 Dump](https://www.certblaze.com/microsoft/sc-900) |
 
 ---
 
 ## 🟢 Google Cloud Certification Exam Dumps
 
-Google Cloud certs are gaining serious traction, especially in organizations using BigQuery, Vertex AI, and GKE. The **Professional Cloud Architect** is one of the highest-paying certifications in the entire industry according to multiple salary surveys. If you're just getting started, the **Cloud Digital Leader** is the foundational entry point.
+Google Cloud certs are gaining serious traction, especially in organizations using BigQuery, Vertex AI, and GKE. The **Professional Cloud Architect** is one of the highest-paying certifications in the industry according to multiple salary surveys. If you're just getting started, the **Cloud Digital Leader** is the foundational entry point.
 
-| Exam Name | Exam Dump |
-|-----------|-----------|
-| Cloud Digital Leader | [View Dump](https://www.certblaze.com/google/cloud-digital-leader) |
-| Associate Cloud Engineer | [View Dump](https://www.certblaze.com/google/associate-cloud-engineer) |
-| Associate Google Workspace Administrator | [View Dump](https://www.certblaze.com/google/associate-google-workspace-administrator) |
-| Generative AI Leader | [View Dump](https://www.certblaze.com/google/generative-ai-leader) |
-| Professional Cloud Architect | [View Dump](https://www.certblaze.com/google/professional-cloud-architect) |
-| Professional Cloud Database Engineer | [View Dump](https://www.certblaze.com/google/professional-cloud-database-engineer) |
-| Professional Cloud Developer | [View Dump](https://www.certblaze.com/google/professional-cloud-developer) |
-| Professional Cloud DevOps Engineer | [View Dump](https://www.certblaze.com/google/professional-cloud-devops-engineer) |
-| Professional Cloud Network Engineer | [View Dump](https://www.certblaze.com/google/professional-cloud-network-engineer) |
-| Professional Cloud Security Engineer | [View Dump](https://www.certblaze.com/google/professional-cloud-security-engineer) |
-| Professional Data Engineer | [View Dump](https://www.certblaze.com/google/professional-data-engineer) |
-| Professional Machine Learning Engineer | [View Dump](https://www.certblaze.com/google/professional-machine-learning-engineer) |
-| Professional Security Operations Engineer | [View Dump](https://www.certblaze.com/google/professional-security-operations-engineer) |
-
----
-
-## 🟠 Databricks Certification Exam Dumps
-
-Databricks certifications are relatively newer but increasingly valued — especially in data engineering and machine learning roles. They're purely multiple-choice (no labs or PBQs), which makes exam dumps an especially effective study tool since the format maps directly to what you'll see on the exam.
-
-| Exam Name | Exam Dump |
-|-----------|-----------|
-| Databricks Certified Data Analyst Associate | [View Dump](https://www.certblaze.com/databricks/data-analyst-associate) |
-| Databricks Certified Data Engineer Associate | [View Dump](https://www.certblaze.com/databricks/data-engineer-associate) |
-| Databricks Certified Data Engineer Professional | [View Dump](https://www.certblaze.com/databricks/data-engineer-professional) |
-| Databricks Certified Machine Learning Associate | [View Dump](https://www.certblaze.com/databricks/machine-learning-associate) |
-| Databricks Certified Machine Learning Professional | [View Dump](https://www.certblaze.com/databricks/machine-learning-professional) |
-| Databricks Certified Generative AI Engineer Associate | [View Dump](https://www.certblaze.com/databricks/generative-ai-engineer-associate) |
+| Exam Name | Level | Exam Dump |
+|---|---|---|
+| Associate Cloud Engineer | Associate | [Associate Cloud Engineer Dump](https://www.certblaze.com/google/associate-cloud-engineer) |
+| Associate Google Workspace Administrator | Associate | [Associate Google Workspace Administrator Dump](https://www.certblaze.com/google/associate-google-workspace-administrator) |
+| Cloud Digital Leader | Foundational | [Cloud Digital Leader Dump](https://www.certblaze.com/google/cloud-digital-leader) |
+| Generative AI Leader | Foundational | [Generative AI Leader Dump](https://www.certblaze.com/google/generative-ai-leader) |
+| Professional Cloud Architect | Professional | [Professional Cloud Architect Dump](https://www.certblaze.com/google/professional-cloud-architect) |
+| Professional Cloud Database Engineer | Professional | [Professional Cloud Database Engineer Dump](https://www.certblaze.com/google/professional-cloud-database-engineer) |
+| Professional Cloud Developer | Professional | [Professional Cloud Developer Dump](https://www.certblaze.com/google/professional-cloud-developer) |
+| Professional Cloud DevOps Engineer | Professional | [Professional Cloud DevOps Engineer Dump](https://www.certblaze.com/google/professional-cloud-devops-engineer) |
+| Professional Cloud Network Engineer | Professional | [Professional Cloud Network Engineer Dump](https://www.certblaze.com/google/professional-cloud-network-engineer) |
+| Professional Cloud Security Engineer | Professional | [Professional Cloud Security Engineer Dump](https://www.certblaze.com/google/professional-cloud-security-engineer) |
+| Professional Data Engineer | Professional | [Professional Data Engineer Dump](https://www.certblaze.com/google/professional-data-engineer) |
+| Professional Machine Learning Engineer | Professional | [Professional Machine Learning Engineer Dump](https://www.certblaze.com/google/professional-machine-learning-engineer) |
 
 ---
 
@@ -234,13 +226,15 @@ Databricks certifications are relatively newer but increasingly valued — espec
 CompTIA certs are vendor-neutral, which makes them a fantastic starting point if you're breaking into IT or want credentials that apply across any tech stack. **Security+ (SY0-701)** is practically a requirement for government and defense IT roles, and **A+** is the go-to for anyone starting a career in IT support.
 
 | Exam Code | Exam Name | Certification | Exam Dump |
-|-----------|-----------|---------------|-----------|
-| **220-1201** | A+ Core 1 | CompTIA A+ | [View Dump](https://www.certblaze.com/comptia/220-1201) |
-| **220-1202** | A+ Core 2 | CompTIA A+ | [View Dump](https://www.certblaze.com/comptia/220-1202) |
-| **N10-009** | Network+ | CompTIA Network+ | [View Dump](https://www.certblaze.com/comptia/n10-009) |
-| **SY0-701** | Security+ | CompTIA Security+ | [View Dump](https://www.certblaze.com/comptia/sy0-701) |
-| **CS0-003** | CySA+ | CompTIA CySA+ | [View Dump](https://www.certblaze.com/comptia/cs0-003) |
-| **CV0-004** | Cloud+ | CompTIA Cloud+ | [View Dump](https://www.certblaze.com/comptia/cv0-004) |
+|---|---|---|---|
+| **220-1201** | A+ Core 1 | CompTIA A+ | [220-1201 Dump](https://www.certblaze.com/comptia/220-1201) |
+| **220-1202** | A+ Core 2 | CompTIA A+ | [220-1202 Dump](https://www.certblaze.com/comptia/220-1202) |
+| **CS0-003** | CySA+ | CompTIA CySA+ | [CS0-003 Dump](https://www.certblaze.com/comptia/cs0-003) |
+| **CV0-004** | Cloud+ | CompTIA Cloud+ | [CV0-004 Dump](https://www.certblaze.com/comptia/cv0-004) |
+| **N10-009** | Network+ | CompTIA Network+ | [N10-009 Dump](https://www.certblaze.com/comptia/n10-009) |
+| **PK0-005** | Project+ | CompTIA Project+ | [PK0-005 Dump](https://www.certblaze.com/comptia/pk0-005) |
+| **PT0-003** | PenTest+ | CompTIA PenTest+ | [PT0-003 Dump](https://www.certblaze.com/comptia/pt0-003) |
+| **SY0-701** | Security+ | CompTIA Security+ | [SY0-701 Dump](https://www.certblaze.com/comptia/sy0-701) |
 
 ---
 
@@ -258,17 +252,17 @@ These are things I wish someone had told me before my first cert exam:
 
 5. **Know the exam format.** Different vendors have different question styles. AWS is all multiple-choice, Microsoft can include hands-on labs, CompTIA has performance-based questions. Using a dump from the right vendor helps you get comfortable with the specific format.
 
-6. **Don't overthink it.** In my experience, the most obvious answer is usually the right one. If you find yourself constructing an elaborate justification for why a weird answer might be correct — it's probably not.
+6. **Check the retirement date before you start.** Certification exams get replaced regularly — AI-102 and AZ-204 were both retired in 2026, for example. Studying for a version that retires next month is a waste of a few weeks. The vendor's own certification page always lists the final test date.
+
+7. **Don't overthink it.** In my experience, the most obvious answer is usually the right one. If you find yourself constructing an elaborate justification for why a weird answer might be correct — it's probably not.
 
 ---
 
 ## 📥 Where to Get These Exam Dumps
 
-👉 [**Browse all 61+ exam dumps here**](https://www.certblaze.com/)
+👉 [**Browse all 67 exam dumps here**](https://www.certblaze.com/)
 
-I've tried a lot of exam prep resources over the years, and the combination of real questions + detailed explanations + low cost is hard to beat. The free sample is genuinely useful too — 15 questions is enough to see whether the material matches what you need.
-
-
+I've tried a lot of exam prep resources over the years, and the combination of real questions + detailed explanations + low cost is hard to beat. Every exam has a **free 15-question sample with no signup**, so you can judge the quality before you spend anything.
 
 ---
 
@@ -280,4 +274,12 @@ An exam dump is a collection of practice questions sourced from real IT certific
 
 **Are exam dumps enough to pass?**
 
-Exam dumps are an excellent study tool, but I'd recommend combining them with hands-on practice and official documentation — especially for exams with labs (like Microsoft) or performance-based questions (like CompTIA). That said, for purely multiple-choice exams (AWS, Databricks), a thorough exam dump can get you very far on its own.
+Exam dumps are an excellent study tool, but I'd recommend combining them with hands-on practice and official documentation — especially for exams with labs (like Microsoft) or performance-based questions (like CompTIA). That said, for purely multiple-choice exams (AWS, Google Cloud), a thorough exam dump can get you very far on its own.
+
+**How current are these?**
+
+The links in this repo are re-checked against the live catalog periodically, and the "Last verified" date at the top tells you when. Retired exams get removed rather than left to rot — if a certification you're looking for isn't listed, it's usually because the vendor retired it.
+
+**A link is broken / an exam is missing — what do I do?**
+
+Open an issue on this repo and I'll fix it. Vendors retire and rename exams several times a year, so things do drift between updates.
