@@ -6,9 +6,9 @@ If you're preparing for an IT certification exam, you already know the struggle:
 
 I've been through it. Multiple times. And the single most effective thing that helped me pass was practicing with **exam dumps** — real questions from actual exams, with verified answers and solid explanations.
 
-This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, and CompTIA**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
+This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, CompTIA and Anthropic (Claude)**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
 
-> **Last verified:** 2026-09-06 — all 67 links below were checked against the live catalog. Vendor pricing and exam formats are taken from official vendor documentation and change periodically; always confirm on the vendor's own page before booking.
+> **Last verified:** 2026-12-20 — all 75 exam links below were checked against the live catalog. Vendor pricing and exam formats are taken from official vendor documentation and change periodically; always confirm on the vendor's own page before booking.
 
 ---
 
@@ -20,6 +20,7 @@ This repo is a curated collection of links to high-quality exam dumps for the mo
 - [Microsoft Exam Dumps](#-microsoft-certification-exam-dumps)
 - [Google Cloud Exam Dumps](#-google-cloud-certification-exam-dumps)
 - [CompTIA Exam Dumps](#-comptia-certification-exam-dumps)
+- [Anthropic Claude Exam Dumps](#-anthropic-claude-certification-exam-dumps)
 - [Tips for Passing Your Certification Exam](#-tips-for-passing-your-certification-exam)
 - [Where to Get These Exam Dumps](#-where-to-get-these-exam-dumps)
 - [FAQ](#-frequently-asked-questions)
@@ -103,6 +104,20 @@ One of the most common questions I get is *"how long do I actually have?"* — h
 
 > 💡 **Pro tip:** CompTIA PBQs can eat up a lot of time. Many experienced test-takers recommend flagging the PBQs, doing all the multiple-choice questions first, then returning to the PBQs with whatever time is left.
 
+### Anthropic (Claude)
+
+| Exam | Duration | Questions | Passing Score | Price |
+|------|----------|-----------|---------------|-------|
+| Associate - Foundations (CCAO-F) | 120 min | 70 (60 scored) | 720 / 1000 | $99 |
+| Developer / Architect - Foundations (CCDV-F, CCAR-F) | 120 min | 60–70 | 720 / 1000 | $125 |
+| Architect - Professional (CCAR-P) | 120 min | 70 (60 scored) | 720 / 1000 | $175 |
+
+- **Format:** Multiple-choice. The Architect exams set every question inside a production scenario (CCAR-F draws 4 scenarios from a bank of 6).
+- **Delivered by:** Pearson, proctored, with an ID check before you start.
+- **Who can take it:** members of the Claude Partner Network; companies that bring Claude to market can join for free.
+- **Badge:** passing earns a Credly digital badge.
+- **Developer - Professional (CCDV-P)** also costs $175; there's no practice bank for it yet.
+
 ---
 
 ## ☁️ Amazon AWS Certification Exam Dumps
@@ -117,10 +132,8 @@ AWS certifications are some of the most in-demand credentials in cloud computing
 | **CLF-C02** | AWS Certified Cloud Practitioner | Foundational | [CLF-C02 Dump](https://www.certblaze.com/amazon/clf-c02) |
 | **DEA-C01** | AWS Certified Data Engineer - Associate | Associate | [DEA-C01 Dump](https://www.certblaze.com/amazon/dea-c01) |
 | **DOP-C02** | AWS Certified DevOps Engineer - Professional | Professional | [DOP-C02 Dump](https://www.certblaze.com/amazon/dop-c02) |
-| **DVA-C02** | AWS Certified Developer - Associate | Associate | [DVA-C02 Dump](https://www.certblaze.com/amazon/dva-c02) |
 | **MLA-C01** | AWS Certified Machine Learning Engineer - Associate | Associate | [MLA-C01 Dump](https://www.certblaze.com/amazon/mla-c01) |
 | **SAA-C03** | AWS Certified Solutions Architect - Associate | Associate | [SAA-C03 Dump](https://www.certblaze.com/amazon/saa-c03) |
-| **SAP-C02** | AWS Certified Solutions Architect - Professional | Professional | [SAP-C02 Dump](https://www.certblaze.com/amazon/sap-c02) |
 | **SCS-C03** | AWS Certified Security - Specialty | Specialty | [SCS-C03 Dump](https://www.certblaze.com/amazon/scs-c03) |
 | **SOA-C03** | AWS Certified CloudOps Engineer - Associate | Associate | [SOA-C03 Dump](https://www.certblaze.com/amazon/soa-c03) |
 
@@ -135,10 +148,10 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 | Exam Code | Exam Name | Certification | Exam Dump |
 |---|---|---|---|
 | **AZ-104** | Microsoft Azure Administrator | Microsoft Certified: Azure Administrator Associate | [AZ-104 Dump](https://www.certblaze.com/microsoft/az-104) |
+| **AZ-120** | Planning and Administering Azure for SAP Workloads | Microsoft Certified: Azure for SAP Workloads Specialty | [AZ-120 Dump](https://www.certblaze.com/microsoft/az-120) |
 | **AZ-140** | Configuring and Operating Microsoft Azure Virtual Desktop | Microsoft Certified: Azure Virtual Desktop Specialty | [AZ-140 Dump](https://www.certblaze.com/microsoft/az-140) |
 | **AZ-305** | Designing Microsoft Azure Infrastructure Solutions | Microsoft Certified: Azure Solutions Architect Expert | [AZ-305 Dump](https://www.certblaze.com/microsoft/az-305) |
 | **AZ-400** | Designing and Implementing Microsoft DevOps Solutions | Microsoft Certified: Azure DevOps Engineer Expert | [AZ-400 Dump](https://www.certblaze.com/microsoft/az-400) |
-| **AZ-500** | Microsoft Azure Security Technologies | Microsoft Certified: Azure Security Engineer Associate | [AZ-500 Dump](https://www.certblaze.com/microsoft/az-500) |
 | **AZ-700** | Designing and Implementing Microsoft Azure Networking Solutions | Microsoft Certified: Azure Network Engineer Associate | [AZ-700 Dump](https://www.certblaze.com/microsoft/az-700) |
 | **AZ-900** | Microsoft Azure Fundamentals | Microsoft Certified: Azure Fundamentals | [AZ-900 Dump](https://www.certblaze.com/microsoft/az-900) |
 
@@ -147,6 +160,8 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 | Exam Code | Exam Name | Certification | Exam Dump |
 |---|---|---|---|
 | **AB-100** | Agentic AI Business Solutions Architect | Microsoft Certified: Agentic AI Business Solutions Architect | [AB-100 Dump](https://www.certblaze.com/microsoft/ab-100) |
+| **AB-410** | Building Intelligent Applications | Microsoft Certified: Intelligent Applications Builder Associate | [AB-410 Dump](https://www.certblaze.com/microsoft/ab-410) |
+| **AB-620** | Designing and Building Integrated AI Solutions in Copilot Studio | Microsoft Certified: AI Agent Builder Associate | [AB-620 Dump](https://www.certblaze.com/microsoft/ab-620) |
 | **AB-730** | AI Business Professional | Microsoft Certified: AI Business Professional | [AB-730 Dump](https://www.certblaze.com/microsoft/ab-730) |
 | **AB-731** | AI Transformation Leader | Microsoft Certified: AI Transformation Leader | [AB-731 Dump](https://www.certblaze.com/microsoft/ab-731) |
 | **AB-900** | Microsoft 365 Copilot and Agent Administration Fundamentals | Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | [AB-900 Dump](https://www.certblaze.com/microsoft/ab-900) |
@@ -157,6 +172,7 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 
 | Exam Code | Exam Name | Certification | Exam Dump |
 |---|---|---|---|
+| **DP-420** | Building AI Applications with Azure Cosmos DB | Microsoft Certified: Azure Cosmos DB AI Developer Associate | [DP-420 Dump](https://www.certblaze.com/microsoft/dp-420) |
 | **DP-600** | Implementing Analytics Solutions Using Microsoft Fabric | Microsoft Certified: Fabric Analytics Engineer Associate | [DP-600 Dump](https://www.certblaze.com/microsoft/dp-600) |
 | **DP-700** | Implementing Data Engineering Solutions Using Microsoft Fabric | Microsoft Certified: Fabric Data Engineer Associate | [DP-700 Dump](https://www.certblaze.com/microsoft/dp-700) |
 | **DP-900** | Microsoft Azure Data Fundamentals | Microsoft Certified: Azure Data Fundamentals | [DP-900 Dump](https://www.certblaze.com/microsoft/dp-900) |
@@ -165,8 +181,8 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 
 | Exam Code | Exam Name | Certification | Exam Dump |
 |---|---|---|---|
+| **AB-650** | Administering Microsoft 365 and AI Services | Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate | [AB-650 Dump](https://www.certblaze.com/microsoft/ab-650) |
 | **MD-102** | Endpoint Administrator | Microsoft 365 Certified: Endpoint Administrator Associate | [MD-102 Dump](https://www.certblaze.com/microsoft/md-102) |
-| **MS-102** | Microsoft 365 Administrator | Microsoft 365 Certified: Administrator Expert | [MS-102 Dump](https://www.certblaze.com/microsoft/ms-102) |
 | **MS-700** | Managing Microsoft Teams | Microsoft 365 Certified: Teams Administrator Associate | [MS-700 Dump](https://www.certblaze.com/microsoft/ms-700) |
 | **MS-721** | Collaboration Communications Systems Engineer | Microsoft 365 Certified: Collaboration Communications Systems Engineer Associate | [MS-721 Dump](https://www.certblaze.com/microsoft/ms-721) |
 
@@ -174,9 +190,7 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 
 | Exam Code | Exam Name | Certification | Exam Dump |
 |---|---|---|---|
-| **PL-200** | Microsoft Power Platform Functional Consultant | Microsoft Certified: Power Platform Functional Consultant Associate | [PL-200 Dump](https://www.certblaze.com/microsoft/pl-200) |
 | **PL-300** | Microsoft Power BI Data Analyst | Microsoft Certified: Power BI Data Analyst Associate | [PL-300 Dump](https://www.certblaze.com/microsoft/pl-300) |
-| **PL-400** | Microsoft Power Platform Developer | Microsoft Certified: Power Platform Developer Associate | [PL-400 Dump](https://www.certblaze.com/microsoft/pl-400) |
 | **PL-900** | Microsoft Power Platform Fundamentals | Microsoft Certified: Power Platform Fundamentals | [PL-900 Dump](https://www.certblaze.com/microsoft/pl-900) |
 
 ### Dynamics 365
@@ -197,7 +211,8 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 | **SC-100** | Microsoft Cybersecurity Architect | Microsoft Certified: Cybersecurity Architect Expert | [SC-100 Dump](https://www.certblaze.com/microsoft/sc-100) |
 | **SC-200** | Microsoft Security Operations Analyst | Microsoft Certified: Security Operations Analyst Associate | [SC-200 Dump](https://www.certblaze.com/microsoft/sc-200) |
 | **SC-300** | Microsoft Entra Identity and Access Administrator | Microsoft Certified: Identity and Access Administrator Associate | [SC-300 Dump](https://www.certblaze.com/microsoft/sc-300) |
-| **SC-400** | Microsoft Information Protection Administrator | Microsoft Certified: Information Protection and Compliance Administrator Associate | [SC-400 Dump](https://www.certblaze.com/microsoft/sc-400) |
+| **SC-401** | Administering Information Security in Microsoft 365 | Microsoft Certified: Information Security Administrator Associate | [SC-401 Dump](https://www.certblaze.com/microsoft/sc-401) |
+| **SC-500** | Implementing End-to-End Security Controls for Cloud and AI Workloads | Microsoft Certified: Cloud and AI Security Engineer Associate | [SC-500 Dump](https://www.certblaze.com/microsoft/sc-500) |
 | **SC-900** | Microsoft Security, Compliance, and Identity Fundamentals | Microsoft Certified: Security, Compliance, and Identity Fundamentals | [SC-900 Dump](https://www.certblaze.com/microsoft/sc-900) |
 
 ---
@@ -231,12 +246,29 @@ CompTIA certs are vendor-neutral, which makes them a fantastic starting point if
 |---|---|---|---|
 | **220-1201** | A+ Core 1 | CompTIA A+ | [220-1201 Dump](https://www.certblaze.com/comptia/220-1201) |
 | **220-1202** | A+ Core 2 | CompTIA A+ | [220-1202 Dump](https://www.certblaze.com/comptia/220-1202) |
+| **CAS-005** | SecurityX | CompTIA SecurityX | [CAS-005 Dump](https://www.certblaze.com/comptia/cas-005) |
+| **CNX-001** | CloudNetX | CompTIA CloudNetX | [CNX-001 Dump](https://www.certblaze.com/comptia/cnx-001) |
 | **CS0-003** | CySA+ | CompTIA CySA+ | [CS0-003 Dump](https://www.certblaze.com/comptia/cs0-003) |
 | **CV0-004** | Cloud+ | CompTIA Cloud+ | [CV0-004 Dump](https://www.certblaze.com/comptia/cv0-004) |
+| **DA0-002** | Data+ | CompTIA Data+ | [DA0-002 Dump](https://www.certblaze.com/comptia/da0-002) |
 | **N10-009** | Network+ | CompTIA Network+ | [N10-009 Dump](https://www.certblaze.com/comptia/n10-009) |
 | **PK0-005** | Project+ | CompTIA Project+ | [PK0-005 Dump](https://www.certblaze.com/comptia/pk0-005) |
 | **PT0-003** | PenTest+ | CompTIA PenTest+ | [PT0-003 Dump](https://www.certblaze.com/comptia/pt0-003) |
+| **SK0-005** | Server+ | CompTIA Server+ | [SK0-005 Dump](https://www.certblaze.com/comptia/sk0-005) |
 | **SY0-701** | Security+ | CompTIA Security+ | [SY0-701 Dump](https://www.certblaze.com/comptia/sy0-701) |
+
+---
+
+## 🟠 Anthropic Claude Certification Exam Dumps
+
+Anthropic's Claude certifications are the newest AI credentials on this list, launched in 2026 for people who use or build with Claude at work. They're open to members of the Claude Partner Network. If you design agentic systems, **Claude Certified Architect - Foundations (CCAR-F)** is the one to start with; it was called **CCA-F** at launch. See the [Claude certification guide](https://www.certblaze.com/anthropic) for costs, eligibility and which exam to take first.
+
+| Exam Code | Exam Name | Level | Exam Dump |
+|---|---|---|---|
+| **CCAO-F** | Claude Certified Associate - Foundations | Foundational | [CCAO-F Dump](https://www.certblaze.com/anthropic/ccao-f) |
+| **CCAR-F** | Claude Certified Architect - Foundations | Foundational | [CCAR-F Dump](https://www.certblaze.com/anthropic/ccar-f) |
+| **CCAR-P** | Claude Certified Architect - Professional | Professional | [CCAR-P Dump](https://www.certblaze.com/anthropic/ccar-p) |
+| **CCDV-F** | Claude Certified Developer - Foundations | Foundational | [CCDV-F Dump](https://www.certblaze.com/anthropic/ccdv-f) |
 
 ---
 
@@ -262,7 +294,7 @@ These are things I wish someone had told me before my first cert exam:
 
 ## 📥 Where to Get These Exam Dumps
 
-👉 [**Browse all 67 exam dumps here**](https://www.certblaze.com/)
+👉 [**Browse all 75 exam dumps here**](https://www.certblaze.com/)
 
 I've tried a lot of exam prep resources over the years, and the combination of real questions + detailed explanations + low cost is hard to beat. Every exam has a **free 15-question sample with no signup**, so you can judge the quality before you spend anything.
 
