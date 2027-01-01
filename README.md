@@ -125,7 +125,7 @@ One of the most common questions I get is *"how long do I actually have?"* — h
 
 ---
 
-## ☁️ Amazon AWS Certification Exam Dumps
+## ☁ Amazon AWS Certification Exam Dumps
 
 AWS certifications are some of the most in-demand credentials in cloud computing. If you're starting out, the **Cloud Practitioner (CLF-C02)** is a great entry point. For developers and architects, the **Solutions Architect Associate (SAA-C03)** is the gold standard that most employers look for.
 
