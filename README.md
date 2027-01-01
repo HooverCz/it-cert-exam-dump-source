@@ -6,9 +6,9 @@ If you're preparing for an IT certification exam, you already know the struggle:
 
 I've been through it. Multiple times. And the single most effective thing that helped me pass was practicing with **exam dumps** — real questions from actual exams, with verified answers and solid explanations.
 
-This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, CompTIA and Anthropic (Claude)**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
+This repo is a curated collection of links to high-quality exam dumps for the most popular IT certifications across **AWS, Microsoft, Google Cloud, CompTIA, Cisco, ISACA, ISC2 and Anthropic (Claude)**. Whether you're going for your first cloud cert or adding a specialty to your resume, you'll find something useful here.
 
-> **Last verified:** 2026-12-20 — all 75 exam links below were checked against the live catalog. Vendor pricing and exam formats are taken from official vendor documentation and change periodically; always confirm on the vendor's own page before booking.
+> **Last verified:** 2027-01-01 — all 105 exam links below were checked against the live catalog. Vendor pricing and exam formats are taken from official vendor documentation and change periodically; always confirm on the vendor's own page before booking.
 
 ---
 
@@ -20,6 +20,9 @@ This repo is a curated collection of links to high-quality exam dumps for the mo
 - [Microsoft Exam Dumps](#-microsoft-certification-exam-dumps)
 - [Google Cloud Exam Dumps](#-google-cloud-certification-exam-dumps)
 - [CompTIA Exam Dumps](#-comptia-certification-exam-dumps)
+- [Cisco Exam Dumps](#-cisco-certification-exam-dumps)
+- [ISACA Exam Dumps](#-isaca-certification-exam-dumps)
+- [ISC2 Exam Dumps](#-isc2-certification-exam-dumps)
 - [Anthropic Claude Exam Dumps](#-anthropic-claude-certification-exam-dumps)
 - [Tips for Passing Your Certification Exam](#-tips-for-passing-your-certification-exam)
 - [Where to Get These Exam Dumps](#-where-to-get-these-exam-dumps)
@@ -56,12 +59,12 @@ One of the most common questions I get is *"how long do I actually have?"* — h
 | Foundational (CLF-C02, AIF-C01) | 90 min | 65 | 700 / 1000 | $100 |
 | Associate (SAA, DVA, DEA, MLA, SOA) | 130 min | 65 | 720 / 1000 | $150 |
 | Professional (DOP, SAP, AIP) | 180 min | 75 | 750 / 1000 | $300 |
-| Specialty (ANS, SCS) | 170 min | 65 | 750 / 1000 | $300 |
+| Specialty (SCS) | 170 min | 65 | 750 / 1000 | $300 |
 
 - **Format:** Multiple-choice and multiple-response. No labs or simulations.
 - **Delivered by:** Pearson VUE (test center or online).
 - **Validity:** 3 years.
-- **Heads up:** AWS Certified Advanced Networking – Specialty (ANS-C01) has a final exam date of **December 31, 2026**.
+- **Heads up:** the last day to take AWS Certified Machine Learning Engineer - Associate (MLA-C01) is **January 13, 2027**; MLA-C02 replaces it. Advanced Networking - Specialty (ANS-C01) retired on December 31, 2026.
 
 ### Microsoft
 
@@ -82,7 +85,7 @@ One of the most common questions I get is *"how long do I actually have?"* — h
 | Level | Duration | Questions | Price |
 |-------|----------|-----------|-------|
 | Foundational (Cloud Digital Leader, Generative AI Leader) | 90 min | 50–60 | $99 |
-| Associate (Cloud Engineer, Workspace Administrator) | 120 min | 50–60 | $125 |
+| Associate (Cloud Engineer, Data Practitioner, Workspace Administrator) | 120 min | 50–60 | $125 |
 | Professional | 120 min | 50–60 | $200 |
 
 - **Format:** Multiple-choice and multiple-select. Professional exams often include case study scenarios.
@@ -93,9 +96,11 @@ One of the most common questions I get is *"how long do I actually have?"* — h
 
 | Exam | Duration | Questions |
 |------|----------|-----------|
-| A+ (220-1201 / 220-1202), Network+ (N10-009), Security+ (SY0-701), Cloud+ (CV0-004), Project+ (PK0-005) | 90 min | Up to 90 |
-| CySA+ (CS0-003) | 165 min | Up to 85 |
-| PenTest+ (PT0-003) | 165 min | Up to 90 |
+| A+ (220-1201 / 220-1202), Network+ (N10-009), Security+ (SY0-701), Cloud+ (CV0-004), Project+ (PK0-005), Linux+ (XK0-006), DataSys+ (DS0-001) | 90 min | Up to 90 |
+| CySA+ (CS0-004) | 165 min | Up to 85 |
+| PenTest+ (PT0-003), DataAI (DY0-001) | 165 min | Up to 90 |
+| Tech+ (FC0-U71) | 60 min | Up to 70 |
+| SecAI+ (CY0-001) | 60 min | Up to 60 |
 
 - **Format:** Multiple-choice, multiple-response, and **performance-based questions (PBQs)** — simulations where you configure something in a virtual environment. PBQs usually appear first.
 - **Delivered by:** Pearson VUE (test center or online).
@@ -128,7 +133,6 @@ AWS certifications are some of the most in-demand credentials in cloud computing
 |---|---|---|---|
 | **AIF-C01** | AWS Certified AI Practitioner | Foundational | [AIF-C01 Dump](https://www.certblaze.com/amazon/aif-c01) |
 | **AIP-C01** | AWS Certified Generative AI Developer - Professional | Professional | [AIP-C01 Dump](https://www.certblaze.com/amazon/aip-c01) |
-| **ANS-C01** | AWS Certified Advanced Networking - Specialty | Specialty | [ANS-C01 Dump](https://www.certblaze.com/amazon/ans-c01) |
 | **CLF-C02** | AWS Certified Cloud Practitioner | Foundational | [CLF-C02 Dump](https://www.certblaze.com/amazon/clf-c02) |
 | **DEA-C01** | AWS Certified Data Engineer - Associate | Associate | [DEA-C01 Dump](https://www.certblaze.com/amazon/dea-c01) |
 | **DOP-C02** | AWS Certified DevOps Engineer - Professional | Professional | [DOP-C02 Dump](https://www.certblaze.com/amazon/dop-c02) |
@@ -166,7 +170,9 @@ Microsoft has the broadest exam catalog of any vendor — covering Azure cloud, 
 | **AB-731** | AI Transformation Leader | Microsoft Certified: AI Transformation Leader | [AB-731 Dump](https://www.certblaze.com/microsoft/ab-731) |
 | **AB-900** | Microsoft 365 Copilot and Agent Administration Fundamentals | Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | [AB-900 Dump](https://www.certblaze.com/microsoft/ab-900) |
 | **AI-103** | Develop AI apps and agents on Azure | Microsoft Certified: Azure AI Apps and Agents Developer Associate | [AI-103 Dump](https://www.certblaze.com/microsoft/ai-103) |
+| **AI-200** | Developing AI Cloud Solutions on Azure | Microsoft Certified: Azure AI Cloud Developer Associate | [AI-200 Dump](https://www.certblaze.com/microsoft/ai-200) |
 | **AI-300** | Operationalizing Machine Learning and Generative AI Solutions | Microsoft Certified: Machine Learning Operations (MLOps) Engineer Associate | [AI-300 Dump](https://www.certblaze.com/microsoft/ai-300) |
+| **AI-901** | Microsoft Azure AI Fundamentals | Microsoft Certified: Azure AI Fundamentals | [AI-901 Dump](https://www.certblaze.com/microsoft/ai-901) |
 
 ### Data & Analytics
 
@@ -224,17 +230,20 @@ Google Cloud certs are gaining serious traction, especially in organizations usi
 | Exam Name | Level | Exam Dump |
 |---|---|---|
 | Associate Cloud Engineer | Associate | [Associate Cloud Engineer Dump](https://www.certblaze.com/google/associate-cloud-engineer) |
+| Associate Data Practitioner | Associate | [Associate Data Practitioner Dump](https://www.certblaze.com/google/associate-data-practitioner) |
 | Associate Google Workspace Administrator | Associate | [Associate Google Workspace Administrator Dump](https://www.certblaze.com/google/associate-google-workspace-administrator) |
 | Cloud Digital Leader | Foundational | [Cloud Digital Leader Dump](https://www.certblaze.com/google/cloud-digital-leader) |
 | Generative AI Leader | Foundational | [Generative AI Leader Dump](https://www.certblaze.com/google/generative-ai-leader) |
+| Professional Agentic Architect | Professional | [Professional Agentic Architect Dump](https://www.certblaze.com/google/professional-agentic-architect) |
 | Professional Cloud Architect | Professional | [Professional Cloud Architect Dump](https://www.certblaze.com/google/professional-cloud-architect) |
 | Professional Cloud Database Engineer | Professional | [Professional Cloud Database Engineer Dump](https://www.certblaze.com/google/professional-cloud-database-engineer) |
-| Professional Cloud Developer | Professional | [Professional Cloud Developer Dump](https://www.certblaze.com/google/professional-cloud-developer) |
 | Professional Cloud DevOps Engineer | Professional | [Professional Cloud DevOps Engineer Dump](https://www.certblaze.com/google/professional-cloud-devops-engineer) |
+| Professional Cloud Developer | Professional | [Professional Cloud Developer Dump](https://www.certblaze.com/google/professional-cloud-developer) |
 | Professional Cloud Network Engineer | Professional | [Professional Cloud Network Engineer Dump](https://www.certblaze.com/google/professional-cloud-network-engineer) |
 | Professional Cloud Security Engineer | Professional | [Professional Cloud Security Engineer Dump](https://www.certblaze.com/google/professional-cloud-security-engineer) |
 | Professional Data Engineer | Professional | [Professional Data Engineer Dump](https://www.certblaze.com/google/professional-data-engineer) |
 | Professional Machine Learning Engineer | Professional | [Professional Machine Learning Engineer Dump](https://www.certblaze.com/google/professional-machine-learning-engineer) |
+| Professional Security Operations Engineer | Professional | [Professional Security Operations Engineer Dump](https://www.certblaze.com/google/professional-security-operations-engineer) |
 
 ---
 
@@ -248,14 +257,67 @@ CompTIA certs are vendor-neutral, which makes them a fantastic starting point if
 | **220-1202** | A+ Core 2 | CompTIA A+ | [220-1202 Dump](https://www.certblaze.com/comptia/220-1202) |
 | **CAS-005** | SecurityX | CompTIA SecurityX | [CAS-005 Dump](https://www.certblaze.com/comptia/cas-005) |
 | **CNX-001** | CloudNetX | CompTIA CloudNetX | [CNX-001 Dump](https://www.certblaze.com/comptia/cnx-001) |
-| **CS0-003** | CySA+ | CompTIA CySA+ | [CS0-003 Dump](https://www.certblaze.com/comptia/cs0-003) |
+| **CS0-004** | CySA+ | CompTIA CySA+ | [CS0-004 Dump](https://www.certblaze.com/comptia/cs0-004) |
 | **CV0-004** | Cloud+ | CompTIA Cloud+ | [CV0-004 Dump](https://www.certblaze.com/comptia/cv0-004) |
+| **CY0-001** | SecAI+ | CompTIA SecAI+ | [CY0-001 Dump](https://www.certblaze.com/comptia/cy0-001) |
 | **DA0-002** | Data+ | CompTIA Data+ | [DA0-002 Dump](https://www.certblaze.com/comptia/da0-002) |
+| **DS0-001** | DataSys+ | CompTIA DataSys+ | [DS0-001 Dump](https://www.certblaze.com/comptia/ds0-001) |
+| **DY0-001** | DataAI | CompTIA DataAI | [DY0-001 Dump](https://www.certblaze.com/comptia/dy0-001) |
+| **FC0-U71** | Tech+ | CompTIA Tech+ | [FC0-U71 Dump](https://www.certblaze.com/comptia/fc0-u71) |
 | **N10-009** | Network+ | CompTIA Network+ | [N10-009 Dump](https://www.certblaze.com/comptia/n10-009) |
 | **PK0-005** | Project+ | CompTIA Project+ | [PK0-005 Dump](https://www.certblaze.com/comptia/pk0-005) |
 | **PT0-003** | PenTest+ | CompTIA PenTest+ | [PT0-003 Dump](https://www.certblaze.com/comptia/pt0-003) |
 | **SK0-005** | Server+ | CompTIA Server+ | [SK0-005 Dump](https://www.certblaze.com/comptia/sk0-005) |
 | **SY0-701** | Security+ | CompTIA Security+ | [SY0-701 Dump](https://www.certblaze.com/comptia/sy0-701) |
+| **XK0-006** | Linux+ | CompTIA Linux+ | [XK0-006 Dump](https://www.certblaze.com/comptia/xk0-006) |
+
+---
+
+## 🌐 Cisco Certification Exam Dumps
+
+Cisco certs are the reference point for network engineers. **CCNA (200-301)** is the usual first step. A CCNP needs two exams: a core exam (350-xxx) and one concentration exam (300-xxx) of your choice.
+
+| Exam Code | Exam Name | Certification | Exam Dump |
+|---|---|---|---|
+| **200-201** | Understanding Cisco Cybersecurity Operations Fundamentals (CCNACBR) | CCNA Cybersecurity | [200-201 Dump](https://www.certblaze.com/cisco/200-201) |
+| **200-301** | Implementing and Administering Cisco Solutions (CCNA) | CCNA | [200-301 Dump](https://www.certblaze.com/cisco/200-301) |
+| **200-901** | Automating Networks Using Cisco Platforms (CCNAAUTO) | CCNA Automation | [200-901 Dump](https://www.certblaze.com/cisco/200-901) |
+| **300-410** | Implementing Cisco Enterprise Advanced Routing and Services (ENARSI) | CCNP Enterprise | [300-410 Dump](https://www.certblaze.com/cisco/300-410) |
+| **300-415** | Implementing Cisco Catalyst SD-WAN Solutions (ENSDWI) | CCNP Enterprise | [300-415 Dump](https://www.certblaze.com/cisco/300-415) |
+| **300-420** | Designing Cisco Enterprise Networks (ENSLD) | CCNP Enterprise | [300-420 Dump](https://www.certblaze.com/cisco/300-420) |
+| **300-710** | Securing Networks with Cisco Firewalls (SNCF) | CCNP Security | [300-710 Dump](https://www.certblaze.com/cisco/300-710) |
+| **350-401** | Implementing Cisco Enterprise Network Core Technologies (ENCOR) | CCNP Enterprise | [350-401 Dump](https://www.certblaze.com/cisco/350-401) |
+| **350-501** | Implementing and Operating Cisco Service Provider Network Core Technologies (SPCOR) | CCNP Service Provider | [350-501 Dump](https://www.certblaze.com/cisco/350-501) |
+| **350-601** | Implementing and Operating Cisco Data Center Core Technologies (DCCOR) | CCNP Data Center | [350-601 Dump](https://www.certblaze.com/cisco/350-601) |
+| **350-701** | Implementing and Operating Cisco Security Core Technologies (SCOR) | CCNP Security | [350-701 Dump](https://www.certblaze.com/cisco/350-701) |
+
+---
+
+## 🟣 ISACA Certification Exam Dumps
+
+ISACA certs are for people who audit, govern and manage the risk of IT systems. **CISA** covers audit, **CISM** security management and **CRISC** IT risk. The three "Advanced in AI" exams extend them to AI.
+
+| Exam Code | Exam Name | Questions on the real exam | Exam Dump |
+|---|---|---|---|
+| **AAIA** | Advanced in AI Audit | 90 | [AAIA Dump](https://www.certblaze.com/isaca/aaia) |
+| **AAIR** | Advanced in AI Risk | 90 | [AAIR Dump](https://www.certblaze.com/isaca/aair) |
+| **AAISM** | Advanced in AI Security Management | 90 | [AAISM Dump](https://www.certblaze.com/isaca/aaism) |
+| **CGEIT** | Certified in the Governance of Enterprise IT | 150 | [CGEIT Dump](https://www.certblaze.com/isaca/cgeit) |
+| **CISA** | Certified Information Systems Auditor | 150 | [CISA Dump](https://www.certblaze.com/isaca/cisa) |
+| **CISM** | Certified Information Security Manager | 150 | [CISM Dump](https://www.certblaze.com/isaca/cism) |
+| **CRISC** | Certified in Risk and Information Systems Control | 150 | [CRISC Dump](https://www.certblaze.com/isaca/crisc) |
+
+---
+
+## 🔐 ISC2 Certification Exam Dumps
+
+ISC2 certs are for security professionals. **SSCP** is for hands-on administrators, **CISSP** for experienced security leaders and **CCSP** for cloud security.
+
+| Exam Code | Exam Name | Exam Dump |
+|---|---|---|
+| **CCSP** | Certified Cloud Security Professional | [CCSP Dump](https://www.certblaze.com/isc2/ccsp) |
+| **CISSP** | Certified Information Systems Security Professional | [CISSP Dump](https://www.certblaze.com/isc2/cissp) |
+| **SSCP** | Systems Security Certified Practitioner | [SSCP Dump](https://www.certblaze.com/isc2/sscp) |
 
 ---
 
@@ -294,9 +356,9 @@ These are things I wish someone had told me before my first cert exam:
 
 ## 📥 Where to Get These Exam Dumps
 
-👉 [**Browse all 75 exam dumps here**](https://www.certblaze.com/)
+👉 [**Browse all 105 exam dumps here**](https://www.certblaze.com/)
 
-I've tried a lot of exam prep resources over the years, and the combination of real questions + detailed explanations + low cost is hard to beat. Every exam has a **free 15-question sample with no signup**, so you can judge the quality before you spend anything.
+I've tried a lot of exam prep resources over the years, and the combination of real questions + detailed explanations + low cost is hard to beat. **At least half of the questions of every exam are free to read online, with no signup**, so you can judge the quality before you spend anything.
 
 ---
 
